@@ -1,0 +1,241 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Globo AM" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib2FtLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo AM
+https://cinemaxcloud.dpdns.org/hls/globoam.m3u8?exp=1798049979&sig=b7f832b69a6072add17e210fbf966e68b98f8432a33c939e6ad8a3858407a59b
+#EXTINF:-1 tvg-name="Globo CE" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib2NlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo CE
+https://cinemaxcloud.dpdns.org/hls/globoce.m3u8?exp=1798049980&sig=023c5976ce93ad367a6554b2275dcd37b084cddc3b07ec957baed30c15327a95
+#EXTINF:-1 tvg-name="Globo DF" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib2RmLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo DF
+https://cinemaxcloud.dpdns.org/hls/globodf.m3u8?exp=1798049980&sig=b5557e6592bfeff5a9d1280c12ae152b454664a4dee501032868d4f59dac6a33
+#EXTINF:-1 tvg-name="Globo ES" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib2VzLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo ES
+https://cinemaxcloud.dpdns.org/hls/globoes.m3u8?exp=1798049979&sig=5f28ae18c81456e27a5119aa9b674b72cb86cb88ba588ca806e2f1b1a1858e7f
+#EXTINF:-1 tvg-name="Globo GO" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib2dvLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo GO
+https://cinemaxcloud.dpdns.org/hls/globogo.m3u8?exp=1798049980&sig=ff5c1d12e2ee80cc31dc604e5d32b9d723d77d4c95778e328d2f3c2f7c55ffdc
+#EXTINF:-1 tvg-name="Globo MG" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib21nLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo MG
+https://cinemaxcloud.dpdns.org/hls/globomg.m3u8?exp=1798049979&sig=595ba6ff07bc9d9438184da5cb0c67c174c651821f545085b5e4cf3f84aac5ad
+#EXTINF:-1 tvg-name="Globo Novelas" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/globonovelas.png?v=1" group-title="TV • Abertos",Globo Novelas
+https://cinemaxcloud.dpdns.org/hls/globonovelas.m3u8?exp=1798049980&sig=ab90e474eeec9043fdc182119861994eefc63143de6dad83db2213c1fa27551e
+#EXTINF:-1 tvg-name="Globo PB" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib3BiLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo PB
+https://cinemaxcloud.dpdns.org/hls/globopb.m3u8?exp=1798049980&sig=a186a0335dd1c767baa4f3fadb075d0bed2e83864a6742e10570c94dd7089588
+#EXTINF:-1 tvg-name="Globo PE" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib3BlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo PE
+https://cinemaxcloud.dpdns.org/hls/globope.m3u8?exp=1798049980&sig=73dd2f51e0108f28676d470c25c5f172ce54d0126e169ba28458ba2a41edce08
+#EXTINF:-1 tvg-name="Globo RJ" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2JvcmoucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib3JqLnByZXYucG5nIl0&v=4" group-title="TV • Abertos",Globo RJ
+https://cinemaxcloud.dpdns.org/hls/globorj.m3u8?exp=1798049981&sig=137fb773cca39947733a2a441f29058fc49382a8e1e108358b75403a96893add
+#EXTINF:-1 tvg-name="Globo RS" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib3JzLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvYm9zcC5wcmV2LnBuZyJd&v=4" group-title="TV • Abertos",Globo RS
+https://cinemaxcloud.dpdns.org/hls/globors.m3u8?exp=1798049980&sig=eab4930ac5237a176ba85664cb8dc052cf41135dffe731c83f40a0e316dd9c3e
+#EXTINF:-1 tvg-name="Globo SP" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2Jvc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9nbG9ib3NwLnByZXYucG5nIl0&v=4" group-title="TV • Abertos",Globo SP
+https://cinemaxcloud.dpdns.org/hls/globosp.m3u8?exp=1798049981&sig=8c9388a8044955abc6eabdda46613519bb5f2f21bb4cdfbb4c72090756f5ca53
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2FuaW1hbHBsYW5ldC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2FuaW1hbHBsYW5ldC5wcmV2LnBuZyJd&v=4" group-title="TV • Documentarios",Animal Planet
+https://cinemaxcloud.dpdns.org/hls/animalplanet.m3u8?exp=1798049977&sig=212643b3720de3abef21534808e3a24c4c78432a65143c918c4554d5ec43f3a4
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeWNoYW5uZWwucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9kaXNjb3ZlcnljaGFubmVsLnByZXYucG5nIl0&v=4" group-title="TV • Documentarios",Discovery Channel
+https://cinemaxcloud.dpdns.org/hls/discoverychannel.m3u8?exp=1798049976&sig=f70535ff6e5b3f58901910255f65c2a14189a580e5cd123ee3733abf364882ae
+#EXTINF:-1 tvg-name="Discovery H&H" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeWhoLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZGlzY292ZXJ5aGgucHJldi5wbmciXQ&v=4" group-title="TV • Documentarios",Discovery H&H
+https://cinemaxcloud.dpdns.org/hls/discoveryhh.m3u8?exp=1798049976&sig=e11dad4a660f0e03941483177d60d82614f87f1a556713749054aa41ec187286
+#EXTINF:-1 tvg-name="Discovery ID" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeWNoYW5uZWwucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9kaXNjb3ZlcnlpZC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeWNoYW5uZWwucHJldi5wbmciXQ&v=4" group-title="TV • Documentarios",Discovery ID
+https://cinemaxcloud.dpdns.org/hls/discoveryid.m3u8?exp=1798049977&sig=0231e6e142587a2f8dc6b9d0223d2a4719a3edae1f6f15e5f361d9c5f5a109f9
+#EXTINF:-1 tvg-name="Discovery Science" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeXNjaWVuY2UucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9kaXNjb3ZlcnlzY2llbmNlLnByZXYucG5nIl0&v=4" group-title="TV • Documentarios",Discovery Science
+https://cinemaxcloud.dpdns.org/hls/discoveryscience.m3u8?exp=1798049977&sig=a4a9f43848d3f59a6e511beaca819e307f915be13b2092ae427fe5abd53b967b
+#EXTINF:-1 tvg-name="Discovery Theater" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeXRoZWF0ZXIucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9kaXNjb3Zlcnl0aGVhdGhlci5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeXRoZWF0ZXIucHJldi5wbmciXQ&v=4" group-title="TV • Documentarios",Discovery Theater
+https://cinemaxcloud.dpdns.org/hls/discoverytheather.m3u8?exp=1798049977&sig=5baa2616e7da9970b279c2810dc6ca531bbf05b0863050bb86ad0834ebd1b620
+#EXTINF:-1 tvg-name="Discovery Turbo" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeXR1cmJvLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZGlzY292ZXJ5dHVyYm8ucHJldi5wbmciXQ&v=4" group-title="TV • Documentarios",Discovery Turbo
+https://cinemaxcloud.dpdns.org/hls/discoveryturbo.m3u8?exp=1798049977&sig=2e1963dfa1793d0a0adf4ff7631b468721d2d36cd25ff8db79b8d82becf48571
+#EXTINF:-1 tvg-name="Discovery World" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeXdvcmxkLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZGlzY292ZXJ5d29ybGQucHJldi5wbmciXQ&v=4" group-title="TV • Documentarios",Discovery World
+https://cinemaxcloud.dpdns.org/hls/discoveryworld.m3u8?exp=1798049977&sig=dc0d763068a1257ea6e0604ec4cfd9409cd87373a7408e056f3f61d395562733
+#EXTINF:-1 tvg-name="History" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hpc3RvcnkucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9oaXN0b3J5LnByZXYucG5nIl0&v=4" group-title="TV • Documentarios",History
+https://cinemaxcloud.dpdns.org/hls/history.m3u8?exp=1798049977&sig=bdf8a239ddc99fa4013c25d582bfe18c21e9e6c43e6e92290736cb9fad8930e3
+#EXTINF:-1 tvg-name="History 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hpc3RvcnkyLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvaGlzdG9yeTIucHJldi5wbmciXQ&v=4" group-title="TV • Documentarios",History 2
+https://cinemaxcloud.dpdns.org/hls/history2.m3u8?exp=1798049977&sig=c45e0e18bbb90fe2bc766e71179dbffacaa1721ec6ad5bd96258c65f247f96f0
+#EXTINF:-1 tvg-name="Band Sports" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2JhbmRzcG9ydHMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9iYW5kc3BvcnRzLnByZXYucG5nIl0&v=4" group-title="TV • Esportes",Band Sports
+https://cinemaxcloud.dpdns.org/hls/bandsports.m3u8?exp=1798049978&sig=6fdbddad6e9133cc542e5afee2936730acda6a8a7f2750aa91e8c58aa1be5a2d
+#EXTINF:-1 tvg-name="Combate" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2NvbWJhdGUucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9jb21iYXRlLnByZXYucG5nIl0&v=4" group-title="TV • Esportes",Combate
+https://cinemaxcloud.dpdns.org/hls/combate.m3u8?exp=1798049977&sig=beab7c32b12ef9901cd3bc99c24f0c7567a3795bf7c069557a81afc6fbdfbb16
+#EXTINF:-1 tvg-name="Max - 1" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL21heC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL21heDEucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9tYXgucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Max - 1
+https://cinemaxcloud.dpdns.org/hls/max1.m3u8?exp=1798049978&sig=14cf4e82e3d7a9950ed8704796caf07ec1edff6fd78265a718a85570af553c3b
+#EXTINF:-1 tvg-name="Max - 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL21heC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL21heDIucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9tYXgucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Max - 2
+https://cinemaxcloud.dpdns.org/hls/max2.m3u8?exp=1798049978&sig=848f3129615e5c55bd0cdc835ce10accd1e7f9c7e6600aa48f67f9fcb42e9656
+#EXTINF:-1 tvg-name="Max - 3" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL21heC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL21heDMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9tYXgucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Max - 3
+https://cinemaxcloud.dpdns.org/hls/max3.m3u8?exp=1798049977&sig=6f8139b03cd2419c4fe7b141d3fe742abae418751dfb575afeb2f236638deba3
+#EXTINF:-1 tvg-name="Paramount Plus" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3BhcmFtb3VudHBsdXMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9wYXJhbW91bnRwbHVzLnByZXYucG5nIl0&v=4" group-title="TV • Esportes",Paramount Plus
+https://cinemaxcloud.dpdns.org/hls/paramountplus.m3u8?exp=1798049977&sig=6ef44b3bf665e12bb5daa53dad42788aa2732d38b1d63223deae4e30f47694d4
+#EXTINF:-1 tvg-name="Premiere 1" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByZW1pZXJlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Premiere 1
+https://cinemaxcloud.dpdns.org/hls/premiere.m3u8?exp=1798049977&sig=92fdcf4dbcdae14a8380c01b4daf6e76a161b5ac179bd656c40e7f164f8424fb
+#EXTINF:-1 tvg-name="Premiere 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByZW1pZXJlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUyLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Premiere 2
+https://cinemaxcloud.dpdns.org/hls/premiere2.m3u8?exp=1798049977&sig=45b8745a342d9b00b89d2853fd81282a52f2c78afb46b4a75af988d5890050d2
+#EXTINF:-1 tvg-name="Premiere 3" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByZW1pZXJlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUzLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Premiere 3
+https://cinemaxcloud.dpdns.org/hls/premiere3.m3u8?exp=1798049977&sig=6de65601ab94f36416fdc6b1c2dd98a43fb91bb83ec837c000a9120af9a0d648
+#EXTINF:-1 tvg-name="Premiere 4" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByZW1pZXJlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmU0LnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Premiere 4
+https://cinemaxcloud.dpdns.org/hls/premiere4.m3u8?exp=1798049977&sig=2af06a1ebdf51efaa977c2709e19bcb8f2868e638268be19175ba16303a13895
+#EXTINF:-1 tvg-name="Premiere 5" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByZW1pZXJlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmU1LnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Premiere 5
+https://cinemaxcloud.dpdns.org/hls/premiere5.m3u8?exp=1798049977&sig=9cf24100ea766f245354eb7e6498ce8473fdb0a70b8e8363b01130e70dbf6111
+#EXTINF:-1 tvg-name="Premiere 6" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByZW1pZXJlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmU2LnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Premiere 6
+https://cinemaxcloud.dpdns.org/hls/premiere6.m3u8?exp=1798049977&sig=a1a7dfccb1f3cb19c9b1909a7d1e303bd940ec6ecd84c16e6bc39d7dd6e796d9
+#EXTINF:-1 tvg-name="Premiere 7" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByZW1pZXJlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmU3LnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcHJlbWllcmUucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Premiere 7
+https://cinemaxcloud.dpdns.org/hls/premiere7.m3u8?exp=1798049980&sig=1c1184ebe436920f544fa6a3904ff7622348148dc0116d468e1a0492357b4c36
+#EXTINF:-1 tvg-name="Prime Video" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByaW1ldmlkZW8ucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9wcmltZXZpZGVvLnByZXYucG5nIl0&v=4" group-title="TV • Esportes",Prime Video
+https://cinemaxcloud.dpdns.org/hls/primevideo.m3u8?exp=1798049977&sig=32a1a707b230034872ec31891e5ebc3d5011cc4a61a609152460d3c9ffeb5df7
+#EXTINF:-1 tvg-name="Prime Video 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByaW1ldmlkZW8ucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9wcmltZXZpZGVvMi5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3ByaW1ldmlkZW8ucHJldi5wbmciXQ&v=4" group-title="TV • Esportes",Prime Video 2
+https://cinemaxcloud.dpdns.org/hls/primevideo2.m3u8?exp=1798049978&sig=3d4a5be9c4be16ccb0dd3420f611c9f9a17b6cad11c54ffd120afceb54e847a7
+#EXTINF:-1 tvg-name="Sportv" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wcmV2LnBuZyJd&v=4" group-title="TV • Esportes",Sportv
+https://cinemaxcloud.dpdns.org/hls/sportv.m3u8?exp=1798049978&sig=3782411026deaa43d87178989e6e3ddefb1f14f035c48e4008d8ffedbe2a630e
+#EXTINF:-1 tvg-name="Sportv 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djIucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYyLnByZXYucG5nIl0&v=4" group-title="TV • Esportes",Sportv 2
+https://cinemaxcloud.dpdns.org/hls/sportv2.m3u8?exp=1798049978&sig=180336306b2871d667cc34f47e1c44bffb777a465c60fec421824206ea36c5d5
+#EXTINF:-1 tvg-name="Sportv 3" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYzLnByZXYucG5nIl0&v=4" group-title="TV • Esportes",Sportv 3
+https://cinemaxcloud.dpdns.org/hls/sportv3.m3u8?exp=1798049978&sig=4f1d948650f5b3ec846802600ed00d00265b8667c71c6461357f3ce829aa3a76
+#EXTINF:-1 tvg-name="SportyNet" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldC5wcmV2LnBuZyJd&v=4" group-title="TV • Esportes",SportyNet
+https://cinemaxcloud.dpdns.org/hls/sportynet.m3u8?exp=1798049978&sig=756e499d26efff344769e0e93610d907a99f53099931009c8e5c65c3c22374b4
+#EXTINF:-1 tvg-name="SportyNet+ 1" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldHBsdXMxLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvc3BvcnR5bmV0LnByZXYucG5nIl0&v=4" group-title="TV • Esportes",SportyNet+ 1
+https://cinemaxcloud.dpdns.org/hls/sportynetplus1.m3u8?exp=1798049978&sig=d607ce24c439e85c28ac04c26ab47dbebdaf1c265a8d3ebe4ec09a84296a7290
+#EXTINF:-1 tvg-name="SportyNet+ 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldHBsdXMyLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvc3BvcnR5bmV0LnByZXYucG5nIl0&v=4" group-title="TV • Esportes",SportyNet+ 2
+https://cinemaxcloud.dpdns.org/hls/sportynetplus2.m3u8?exp=1798049977&sig=6dfaaa401181ad96fd5e31e406c3b8640cbb6e59bf76a79b000e81e332e9fab4
+#EXTINF:-1 tvg-name="SportyNet+ 3" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0eW5ldHBsdXMzLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvc3BvcnR5bmV0LnByZXYucG5nIl0&v=4" group-title="TV • Esportes",SportyNet+ 3
+https://cinemaxcloud.dpdns.org/hls/sportynetplus3.m3u8?exp=1798049978&sig=80fec1d347f3d706703aef8074450d37e26be18ac474a0b330a2858b0f437447
+#EXTINF:-1 tvg-name="UFC Fight Pass" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3VmY2ZpZ2h0cGFzcy5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3VmY2ZpZ2h0cGFzcy5wcmV2LnBuZyJd&v=4" group-title="TV • Esportes",UFC Fight Pass
+https://cinemaxcloud.dpdns.org/hls/ufcfightpass.m3u8?exp=1798049978&sig=145fd9d102d251d6c963672d3a12cb9940d21d5e5844ebe2ed9d8fb8f7fe67fb
+#EXTINF:-1 tvg-name="XSports" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3hzcG9ydHMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS94c3BvcnRzLnByZXYucG5nIl0&v=4" group-title="TV • Esportes",XSports
+https://cinemaxcloud.dpdns.org/hls/xsports.m3u8?exp=1798049979&sig=10e5953bf10e43ad678d3782488e4705aa8b6e17889a4e16df5cab4620d30d6b
+#EXTINF:-1 tvg-name="Adult Swim" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2FkdWx0c3dpbS5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2FkdWx0c3dpbS5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",Adult Swim
+https://cinemaxcloud.dpdns.org/hls/adultswim.m3u8?exp=1798049975&sig=31147b0337173469a869e9fc5c0e531f36cc9b935a2ed98c55021ae160f1a705
+#EXTINF:-1 tvg-name="AE" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2FlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvYWUucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",AE
+https://cinemaxcloud.dpdns.org/hls/ae.m3u8?exp=1798049975&sig=65fdf0d9e7d94a22b212f8ccfb382bfdc2e55618fb2c209eced7b19b54fc224b
+#EXTINF:-1 tvg-name="AMC" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2FtYy5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2FtYy5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",AMC
+https://cinemaxcloud.dpdns.org/hls/amc.m3u8?exp=1798049975&sig=8483c198f54e2a64de1e32d14bd7e0d63adb6e7065d0997469e83a03388cc2b9
+#EXTINF:-1 tvg-name="AXN" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2F4bi5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2F4bi5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",AXN
+https://cinemaxcloud.dpdns.org/hls/axn.m3u8?exp=1798049976&sig=d84877a4dafa6927a4efa2380237bdcb4bbedba30f8dbb25be5562c3d658b625
+#EXTINF:-1 tvg-name="Cinemax" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2NpbmVtYXgucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9jaW5lbWF4LnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",Cinemax
+https://cinemaxcloud.dpdns.org/hls/cinemax.m3u8?exp=1798049976&sig=ba629ce188dd60e6a99c7508d1d17d1212cbba368b33d8dd6ade4735a112e276
+#EXTINF:-1 tvg-name="GNT" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dudC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dudC5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",GNT
+https://cinemaxcloud.dpdns.org/hls/gnt.m3u8?exp=1798049975&sig=719a316ad944346707798452035aa1898b387b42003dd4f1fb1757dc6daec3fa
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hiby5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hiby5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",HBO
+https://cinemaxcloud.dpdns.org/hls/hbo.m3u8?exp=1798049976&sig=57632ccec4f0e763c8a976144dc0a15e84aee6dd29f1c11a0d31c9b0c05b05e1
+#EXTINF:-1 tvg-name="HBO 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hibzIucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9oYm8yLnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",HBO 2
+https://cinemaxcloud.dpdns.org/hls/hbo2.m3u8?exp=1798049975&sig=50f51bc736f0e888b5525a3ef509a8c7c0058df7a061e40862f7a2cf28fe862f
+#EXTINF:-1 tvg-name="HBO Family" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib2ZhbWlseS5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib2ZhbWlseS5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",HBO Family
+https://cinemaxcloud.dpdns.org/hls/hbofamily.m3u8?exp=1798049976&sig=9ff76cf7afb61c027db86c2f575cd66c3da05d2f762c4fe7a768c0f407ebecb0
+#EXTINF:-1 tvg-name="HBO Mundi" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib211bmRpLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvaGJvbXVuZGkucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",HBO Mundi
+https://cinemaxcloud.dpdns.org/hls/hbomundi.m3u8?exp=1798049976&sig=4221624f79839b90e8fb12e9d084050b2f8d802dab97f90ce1e3d34f007ea8ba
+#EXTINF:-1 tvg-name="HBO Plus" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib3BsdXMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9oYm9wbHVzLnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",HBO Plus
+https://cinemaxcloud.dpdns.org/hls/hboplus.m3u8?exp=1798049975&sig=345518b276e7a3280b92128c97fbf61efb14c350b956466ebe1ff5f7fd9e1535
+#EXTINF:-1 tvg-name="HBO POP" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib3BvcC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib3BvcC5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",HBO POP
+https://cinemaxcloud.dpdns.org/hls/hbopop.m3u8?exp=1798049975&sig=0bc1655717e798c01804a00f2b17e12aeaa793844f110d52a6ee3f5bc18320da
+#EXTINF:-1 tvg-name="HBO Xtreme" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib3h0cmVtZS5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hib3h0cmVtZS5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",HBO Xtreme
+https://cinemaxcloud.dpdns.org/hls/hboxtreme.m3u8?exp=1798049975&sig=f00535966a0c58ef58aedc55371727d2f4f456bbc31c7c5b37cf0246ea1e637a
+#EXTINF:-1 tvg-name="HGTV" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2hndHYucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9oZ3R2LnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",HGTV
+https://cinemaxcloud.dpdns.org/hls/hgtv.m3u8?exp=1798049975&sig=5631554db2579303003c238e5582f1a05cdfc2388ef5eeeba7eec44d78e841ba
+#EXTINF:-1 tvg-name="Megapix" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL21lZ2FwaXgucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9tZWdhcGl4LnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",Megapix
+https://cinemaxcloud.dpdns.org/hls/megapix.m3u8?exp=1798049976&sig=90dedc6d5d23021f62444724fb35f7d26a6eb5f282d96fc32706fa2266f81556
+#EXTINF:-1 tvg-name="OFF" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL29mZi5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL29mZi5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",OFF
+https://cinemaxcloud.dpdns.org/hls/off.m3u8?exp=1798049976&sig=1bb1d2efd766a49ddf4a7cb409acbdbdd013bf13dd49622fe6bad48e0ff657a3
+#EXTINF:-1 tvg-name="Sony Channel" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3NvbnljaGFubmVsLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvc29ueWNoYW5uZWwucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",Sony Channel
+https://cinemaxcloud.dpdns.org/hls/sonychannel.m3u8?exp=1798049976&sig=9da624633ce3c0e430523e8b0c1799604c71f61cdb44869f803f97f1ef696aeb
+#EXTINF:-1 tvg-name="Space" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3NwYWNlLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvc3BhY2UucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",Space
+https://cinemaxcloud.dpdns.org/hls/space.m3u8?exp=1798049976&sig=a22912dfc2439f38992f325de3ce7e53c9a4c9f8349e55e5fc026e9e10ac7d9e
+#EXTINF:-1 tvg-name="Studio Universal" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3N0dWRpb3VuaXZlcnNhbC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3N0dWRpb3VuaXZlcnNhbC5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",Studio Universal
+https://cinemaxcloud.dpdns.org/hls/studiouniversal.m3u8?exp=1798049976&sig=a9daa6a4745cdfa672d813e3ef84366636d323531947bf9b9b1af5d0dd6c7df0
+#EXTINF:-1 tvg-name="TCM" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RjbS5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RjbS5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",TCM
+https://cinemaxcloud.dpdns.org/hls/tcm.m3u8?exp=1798049976&sig=d10723cce6142308b1ac16e5ffd2286a3a9ec474a245064371413e04398efc7e
+#EXTINF:-1 tvg-name="Telecine Action" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5lYWN0aW9uLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvdGVsZWNpbmVhY3Rpb24ucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",Telecine Action
+https://cinemaxcloud.dpdns.org/hls/telecineaction.m3u8?exp=1798049976&sig=06bfba1a6ad7e1efb8f695a6c21759e444eb6647dd754148cab71c2e5bc3fe10
+#EXTINF:-1 tvg-name="Telecine Cult" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5lY3VsdC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5lY3VsdC5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",Telecine Cult
+https://cinemaxcloud.dpdns.org/hls/telecinecult.m3u8?exp=1798049976&sig=116d58db6b69b7326d15c1b574beecb9ff21b60a0a122876d559a82479cb69e0
+#EXTINF:-1 tvg-name="Telecine Fun" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5lZnVuLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvdGVsZWNpbmVmdW4ucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",Telecine Fun
+https://cinemaxcloud.dpdns.org/hls/telecinefun.m3u8?exp=1798049976&sig=94e3411dd19ad3c70a6d8ce308e110a0595a2f80e8426edc2d5426b85cd20b45
+#EXTINF:-1 tvg-name="Telecine Pipoca" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5lcGlwb2NhLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvdGVsZWNpbmVwaXBvY2EucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",Telecine Pipoca
+https://cinemaxcloud.dpdns.org/hls/telecinepipoca.m3u8?exp=1798049976&sig=6b4b523333e45087950ec3630aafd588ecdcc84b1a7db80b5cba2a345698d991
+#EXTINF:-1 tvg-name="Telecine Premium" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5lcHJlbWl1bS5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5lcHJlbWl1bS5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",Telecine Premium
+https://cinemaxcloud.dpdns.org/hls/telecinepremium.m3u8?exp=1798049976&sig=43f94890f341193c6f2f9dc00c5b5a50483cbdb486ecd9f8d193c93a92a4f49c
+#EXTINF:-1 tvg-name="Telecine Touch" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RlbGVjaW5ldG91Y2gucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS90ZWxlY2luZXRvdWNoLnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",Telecine Touch
+https://cinemaxcloud.dpdns.org/hls/telecinetouch.m3u8?exp=1798049977&sig=9b06f61f8f004922cd6e37de40e26f19cb64de8e8758711accd51de0ee03ae5c
+#EXTINF:-1 tvg-name="TLC" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RsYy5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RsYy5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",TLC
+https://cinemaxcloud.dpdns.org/hls/tlc.m3u8?exp=1798049976&sig=0bab37eca68f7ecf53f60a5efe6c81704e4291c16ae38295863a1c3a03157e30
+#EXTINF:-1 tvg-name="TNT" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RudC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RudC5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",TNT
+https://cinemaxcloud.dpdns.org/hls/tnt.m3u8?exp=1798049976&sig=5607650b7aa33cf8f3472d450ee61e89fc1509140e6496787f1abb34071e115c
+#EXTINF:-1 tvg-name="TNT Novelas" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RudG5vdmVsYXMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS90bnRub3ZlbGFzLnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",TNT Novelas
+https://cinemaxcloud.dpdns.org/hls/tntnovelas.m3u8?exp=1798049976&sig=83c2f8147ff26a871d30fca94180d05c5f2c61039ac642b63582301f55d274c2
+#EXTINF:-1 tvg-name="TNT Series" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RudHNlcmllcy5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3RudHNlcmllcy5wcmV2LnBuZyJd&v=4" group-title="TV • Filmes e Séries",TNT Series
+https://cinemaxcloud.dpdns.org/hls/tntseries.m3u8?exp=1798049976&sig=9a77e1cfd4182b4b08e46f4c7cc8737e36b263b262d3b256fe4a9cd97d48287e
+#EXTINF:-1 tvg-name="Universal" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3VuaXZlcnNhbHR2LnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvdW5pdmVyc2FsdHYucHJldi5wbmciXQ&v=4" group-title="TV • Filmes e Séries",Universal
+https://cinemaxcloud.dpdns.org/hls/universaltv.m3u8?exp=1798049976&sig=d2402ff1b675b1ddc540d0b1cfec6508f94d2f4918daf546ccb0edcdd7956cd6
+#EXTINF:-1 tvg-name="Warnerchannel" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3dhcm5lcmNoYW5uZWwucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS93YXJuZXJjaGFubmVsLnByZXYucG5nIl0&v=4" group-title="TV • Filmes e Séries",Warnerchannel
+https://cinemaxcloud.dpdns.org/hls/warnerchannel.m3u8?exp=1798049977&sig=acde9824689723f21873484d3eb1945376cad9add32e1a1f119ff39a29a8635a
+#EXTINF:-1 tvg-name="24H Chaves" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/24h_chaves.png?v=1" group-title="TV • Infantil",24H Chaves
+https://cinemaxcloud.dpdns.org/hls/24h_chaves.m3u8?exp=1798049981&sig=4ab2c6eb23a3dc9bbf919399f08dca68da5a90065e5ee661d150dc7fd91a86cb
+#EXTINF:-1 tvg-name="24H Dragon Ball Z" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/24h_dragonball.png?v=1" group-title="TV • Infantil",24H Dragon Ball Z
+https://cinemaxcloud.dpdns.org/hls/24h_dragonball.m3u8?exp=1798049980&sig=17773280730eac4c06822edf981ce63c0e5867443b977ff40d3392cf60b35382
+#EXTINF:-1 tvg-name="24H Naruto Clássico" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/24h_naruto.png?v=1" group-title="TV • Infantil",24H Naruto Clássico
+https://cinemaxcloud.dpdns.org/hls/24h_naruto.m3u8?exp=1798049980&sig=c0a688a51f694acb21a972b9977d6f2a5ede9bbdafbbb8c5e553c3a3086b461a
+#EXTINF:-1 tvg-name="24H Os Simpsons" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/24h_simpsons.png?v=1" group-title="TV • Infantil",24H Os Simpsons
+https://cinemaxcloud.dpdns.org/hls/24h_simpsons.m3u8?exp=1798049980&sig=df3554c14e095330d0e846109ccb2f5fa1a980f7ccc133278cc8102a70df8347
+#EXTINF:-1 tvg-name="24H Pica Pau" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/24h_picapau.png?v=1" group-title="TV • Infantil",24H Pica Pau
+https://cinemaxcloud.dpdns.org/hls/24h_picapau.m3u8?exp=1798049981&sig=57b1414e2f06c398bca9f73740770697a04adcc4b27eb9bfa41610789a4fbd1b
+#EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2NhcnRvb25uZXR3b3JrLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvY2FydG9vbm5ldHdvcmsucHJldi5wbmciXQ&v=4" group-title="TV • Infantil",Cartoon Network
+https://cinemaxcloud.dpdns.org/hls/cartoonnetwork.m3u8?exp=1798049981&sig=20bdab3515ef2b17de27e7f452e9ab9c69ad6c709ab6c69ca90cf7b4cafd346c
+#EXTINF:-1 tvg-name="Cartoonito" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2NhcnRvb25pdG8ucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9jYXJ0b29uaXRvLnByZXYucG5nIl0&v=4" group-title="TV • Infantil",Cartoonito
+https://cinemaxcloud.dpdns.org/hls/cartoonito.m3u8?exp=1798049980&sig=d0426b17b557b8f55d317a0b1dff92395fe1a7a63a8f51c056b7bb5d38e0d178
+#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Rpc2NvdmVyeWtpZHMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9kaXNjb3ZlcnlraWRzLnByZXYucG5nIl0&v=4" group-title="TV • Infantil",Discovery Kids
+https://cinemaxcloud.dpdns.org/hls/discoverykids.m3u8?exp=1798049980&sig=8e79400f20f919a5701265cbd4eeba3dba127479b98b03307bdf19747e6aa4ba
+#EXTINF:-1 tvg-name="Gloob" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb29iLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZ2xvb2IucHJldi5wbmciXQ&v=4" group-title="TV • Infantil",Gloob
+https://cinemaxcloud.dpdns.org/hls/gloob.m3u8?exp=1798049981&sig=b2f9d71c3d8c485d81b6369b88e0102e914a0528b2597b73a948fbfe5d892811
+#EXTINF:-1 tvg-name="Band News" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2JhbmRuZXdzLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvYmFuZG5ld3MucHJldi5wbmciXQ&v=4" group-title="TV • Noticias",Band News
+https://cinemaxcloud.dpdns.org/hls/bandnews.m3u8?exp=1798049978&sig=be9cbe09f0295946a7b15ca12f95008fa3abbd9254ded8e09203379cc3fc8847
+#EXTINF:-1 tvg-name="Band RJ" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2JhbmQucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9iYW5kcmoucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9iYW5kLnByZXYucG5nIl0&v=4" group-title="TV • Noticias",Band RJ
+https://cinemaxcloud.dpdns.org/hls/bandrj.m3u8?exp=1798049979&sig=f99000427be2097c7fac678414cf6c2da3a0a99e3727e15bfd7f02703aa5220b
+#EXTINF:-1 tvg-name="Band SP" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2JhbmQucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9iYW5kc3AucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9iYW5kLnByZXYucG5nIl0&v=4" group-title="TV • Noticias",Band SP
+https://cinemaxcloud.dpdns.org/hls/bandsp.m3u8?exp=1798049978&sig=7acf30319ea2161bfad27c471bbb9728b80d5fb495bc6458bccdd30c69c9d396
+#EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2NubmJyYXNpbC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2NubmJyYXNpbC5wcmV2LnBuZyJd&v=4" group-title="TV • Noticias",CNN Brasil
+https://cinemaxcloud.dpdns.org/hls/cnnbrasil.m3u8?exp=1798049978&sig=0676a806d3e2645e7d50284c6069227a08c3778e737f0528255dfb5721f4c153
+#EXTINF:-1 tvg-name="Globo News" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2JvbmV3cy5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2dsb2JvbmV3cy5wcmV2LnBuZyJd&v=4" group-title="TV • Noticias",Globo News
+https://cinemaxcloud.dpdns.org/hls/globonews.m3u8?exp=1798049978&sig=7ffce75bca7c95d4cc9e5a04fd3b8ba17225712a3f3d933fbe9760fa858368ba
+#EXTINF:-1 tvg-name="Record GO" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZGdvLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcmVjb3JkLnByZXYucG5nIl0&v=4" group-title="TV • Noticias",Record GO
+https://cinemaxcloud.dpdns.org/hls/recordgo.m3u8?exp=1798049979&sig=16f74c1e6e7fd847b12e349055db92427ef90a7610cdbf00d1e86fc2caaccb84
+#EXTINF:-1 tvg-name="Record MG" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZG1nLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcmVjb3JkLnByZXYucG5nIl0&v=4" group-title="TV • Noticias",Record MG
+https://cinemaxcloud.dpdns.org/hls/recordmg.m3u8?exp=1798049978&sig=1eab15450a47a1f7e9a9e42b4713bd30156438609b358823bd953202161a911e
+#EXTINF:-1 tvg-name="Record RJ" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZHJqLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcmVjb3JkLnByZXYucG5nIl0&v=4" group-title="TV • Noticias",Record RJ
+https://cinemaxcloud.dpdns.org/hls/recordrj.m3u8?exp=1798049979&sig=9ba963107a81c7c48078813144053431c0205b18471083cf433567766cce78b6
+#EXTINF:-1 tvg-name="Record SP" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlY29yZHNwLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcmVjb3JkLnByZXYucG5nIl0&v=4" group-title="TV • Noticias",Record SP
+https://cinemaxcloud.dpdns.org/hls/recordsp.m3u8?exp=1798049979&sig=5fa60c3caaebbd97a29cc7e2019a41ce7d9be8ea654f90183a2b1f789f19db6f
+#EXTINF:-1 tvg-name="SBT RJ" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3NidC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3NidHJqLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvc2J0LnByZXYucG5nIl0&v=4" group-title="TV • Noticias",SBT RJ
+https://cinemaxcloud.dpdns.org/hls/sbtrj.m3u8?exp=1798049979&sig=5dd9c4ec410ed405f07ab7b1a46e854f3d757a2d35087adec6e8e8be66d4ecb5
+#EXTINF:-1 tvg-name="SBT SP" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3NidC5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3NidHNwLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvc2J0LnByZXYucG5nIl0&v=4" group-title="TV • Noticias",SBT SP
+https://cinemaxcloud.dpdns.org/hls/sbtsp.m3u8?exp=1798049979&sig=5d3303b30d91983c0843cf05ee11cea403d46b6c2ab2464cf4e6b71a83583b94
+#EXTINF:-1 tvg-name="PT - A Bola" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3B0X2Fib2xhLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvYWJvbGEucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9wdF9hYm9sYS5wcmV2LnBuZyJd&v=4" group-title="TV • Portugal",PT - A Bola
+https://cinemaxcloud.dpdns.org/hls/pt_abola.m3u8?exp=1798049981&sig=678312c0fc6c8b3150f0d8ac79c49ed6f3cec0d542c9691217f565bcd4d6f50e
+#EXTINF:-1 tvg-name="PT - Benfica TV" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/pt_benficatv.png?v=1" group-title="TV • Portugal",PT - Benfica TV
+https://cinemaxcloud.dpdns.org/hls/pt_benficatv.m3u8?exp=1798049981&sig=d5f2c47e61d0ae7c66982b314096717432691fc4905043273e3296670e0403be
+#EXTINF:-1 tvg-name="PT - Canal 11" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/pt_canal11.png?v=1" group-title="TV • Portugal",PT - Canal 11
+https://cinemaxcloud.dpdns.org/hls/pt_canal11.m3u8?exp=1798049981&sig=c8168c36b1da8480978bb1a3305f4f9f40f95583204fdd75d5c520a226568bea
+#EXTINF:-1 tvg-name="PT - Eleven 1" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/pt_eleven1.png?v=1" group-title="TV • Portugal",PT - Eleven 1
+https://cinemaxcloud.dpdns.org/hls/pt_eleven1.m3u8?exp=1798049981&sig=7cc24567240a01c526f55c9b1298eb2af236c1c7299abbc32dfaaf160ab1e950
+#EXTINF:-1 tvg-name="PT - Eleven 2" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/pt_eleven2.png?v=1" group-title="TV • Portugal",PT - Eleven 2
+https://cinemaxcloud.dpdns.org/hls/pt_eleven2.m3u8?exp=1798049981&sig=4513b7ae9af7302468aef229727d1180029deceb332d78fc0c4f7a80d888400e
+#EXTINF:-1 tvg-name="PT - Eleven 3" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/pt_eleven3.png?v=1" group-title="TV • Portugal",PT - Eleven 3
+https://cinemaxcloud.dpdns.org/hls/pt_eleven3.m3u8?exp=1798049981&sig=53296e503653aaeadb4bbc79b3583063b6f582115693ea55ba5fb1896779a5b3
+#EXTINF:-1 tvg-name="PT - Sporttv 1" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djEucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYucHJldi5wbmciXQ&v=4" group-title="TV • Portugal",PT - Sporttv 1
+https://cinemaxcloud.dpdns.org/hls/pt_sportv1.m3u8?exp=1798049981&sig=0963620a540576b3d15f94e3eb9e400fcb5491abb8d1474ace0393774331dee3
+#EXTINF:-1 tvg-name="PT - Sporttv 2" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djIucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYucHJldi5wbmciXQ&v=4" group-title="TV • Portugal",PT - Sporttv 2
+https://cinemaxcloud.dpdns.org/hls/pt_sportv2.m3u8?exp=1798049981&sig=7b457d63c568b7254649fd6d61d4a4a7119124222aa0a37f24a95ae3fc597879
+#EXTINF:-1 tvg-name="PT - Sporttv 3" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djMucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYucHJldi5wbmciXQ&v=4" group-title="TV • Portugal",PT - Sporttv 3
+https://cinemaxcloud.dpdns.org/hls/pt_sportv3.m3u8?exp=1798049981&sig=02be18eda5f13b0e75e2473a8114496c31afc8d5261b0354ba840c14a04d4fcb
+#EXTINF:-1 tvg-name="PT - Sporttv 4" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djQucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYucHJldi5wbmciXQ&v=4" group-title="TV • Portugal",PT - Sporttv 4
+https://cinemaxcloud.dpdns.org/hls/pt_sportv4.m3u8?exp=1798049982&sig=75ff026b2863e758e7de1118bd038223d8a612445be7f6d23e670da08ce9937e
+#EXTINF:-1 tvg-name="PT - Sporttv 5" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djUucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYucHJldi5wbmciXQ&v=4" group-title="TV • Portugal",PT - Sporttv 5
+https://cinemaxcloud.dpdns.org/hls/pt_sportv5.m3u8?exp=1798049986&sig=dd90c61adce0766aa6a7d0e2f8b90e6c30e94550453186c63dc13b0ace019916
+#EXTINF:-1 tvg-name="PT - Sporttv 6" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djYucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYucHJldi5wbmciXQ&v=4" group-title="TV • Portugal",PT - Sporttv 6
+https://cinemaxcloud.dpdns.org/hls/pt_sportv6.m3u8?exp=1798049988&sig=f5dd1a63d51a63925283c5eb281d94027bcdecce9bfeae8ee71b03e300c746c0
+#EXTINF:-1 tvg-name="PT - Sporttv 7" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3Nwb3J0djcucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9zcG9ydHYucHJldi5wbmciXQ&v=4" group-title="TV • Portugal",PT - Sporttv 7
+https://cinemaxcloud.dpdns.org/hls/pt_sportv7.m3u8?exp=1798049992&sig=91206faaf795bb23ee845f6e5e26dd579a18a4b38351ed169ec992290ab17539
+#EXTINF:-1 tvg-name="24H Friends" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/24h_friends.png?v=1" group-title="TV • Variedades",24H Friends
+https://cinemaxcloud.dpdns.org/hls/24h_friends.m3u8?exp=1798049979&sig=0aa80e1f77598219ea77e22902a3c2da968f71244739eedbf26f631920131103
+#EXTINF:-1 tvg-name="24H Todo Mundo Odeia o Cris" tvg-logo="https://cinemaxcloud.dpdns.org/local-logos/24h_odeiachris.png?v=1" group-title="TV • Variedades",24H Todo Mundo Odeia o Cris
+https://cinemaxcloud.dpdns.org/hls/24h_odeiachris.m3u8?exp=1798049979&sig=1665016916ca11b93c01a753e78f4a7533240147cd399eca8adda3f0dd75e06d
+#EXTINF:-1 tvg-name="Aparecida" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3R2YXBhcmVjaWRhLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvYXBhcmVjaWRhLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvdHZhcGFyZWNpZGEucHJldi5wbmciXQ&v=4" group-title="TV • Variedades",Aparecida
+https://cinemaxcloud.dpdns.org/hls/aparecida.m3u8?exp=1798049979&sig=faa9bb257f52e362cd7aef36fdb41c02d92e6d8ca5b48af626795e0dd2b8dfe6
+#EXTINF:-1 tvg-name="Cultura" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2N1bHR1cmEucG5nIiwiaHR0cHM6Ly9pbWcuZmF6LW8tZWxpLm9ubGluZS9jdWx0dXJhLnByZXYucG5nIl0&v=4" group-title="TV • Variedades",Cultura
+https://cinemaxcloud.dpdns.org/hls/cultura.m3u8?exp=1798049979&sig=fd7686f7ce409faa66ae50a1a81d08275e67613edf90368825ebb893ba872224
+#EXTINF:-1 tvg-name="Food Network" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL2Zvb2RuZXR3b3JrLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvZm9vZG5ldHdvcmsucHJldi5wbmciXQ&v=4" group-title="TV • Variedades",Food Network
+https://cinemaxcloud.dpdns.org/hls/foodnetwork.m3u8?exp=1798049979&sig=6684a4cbfcf6ab97063b1858710782c4db4ac139525277eefe7b7f09cbd4f72d
+#EXTINF:-1 tvg-name="MTV" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL210di5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL210di5wcmV2LnBuZyJd&v=4" group-title="TV • Variedades",MTV
+https://cinemaxcloud.dpdns.org/hls/mtv.m3u8?exp=1798049979&sig=a2fbb00843a1d0f182f0b70afab17e78eb5f07aa58e19052bfac61f688ea62a3
+#EXTINF:-1 tvg-name="Multishow" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL211bHRpc2hvdy5wbmciLCJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL211bHRpc2hvdy5wcmV2LnBuZyJd&v=4" group-title="TV • Variedades",Multishow
+https://cinemaxcloud.dpdns.org/hls/multishow.m3u8?exp=1798049980&sig=360edb3f92c3ac8ef60b668f3da5bb8500f4a4fe726fb92b9ad675c5d08bf6d5
+#EXTINF:-1 tvg-name="Rede Vida" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3JlZGV2aWRhLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvcmVkZXZpZGEucHJldi5wbmciXQ&v=4" group-title="TV • Variedades",Rede Vida
+https://cinemaxcloud.dpdns.org/hls/redevida.m3u8?exp=1798049980&sig=f5bfa957e189e7b4fd08f1a2a3eec545c754bfc6dc1f99584e933f1024efa545
+#EXTINF:-1 tvg-name="TV Pai Eterno" tvg-logo="https://cinemaxcloud.dpdns.org/logo?u=WyJodHRwczovL2ltZy5mYXotby1lbGkub25saW5lL3R2cGFpZXRlcm5vLnBuZyIsImh0dHBzOi8vaW1nLmZhei1vLWVsaS5vbmxpbmUvdHZwYWlldGVybm8ucHJldi5wbmciXQ&v=4" group-title="TV • Variedades",TV Pai Eterno
+https://cinemaxcloud.dpdns.org/hls/tvpaieterno.m3u8?exp=1798049979&sig=f80914dc56a9dba50cfe6ad99b6410613488511c9f5b43d4d07f905875f2ad69
