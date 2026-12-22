@@ -1,1 +1,36 @@
+name: Atualizar lista CineMax
 
+on:
+  schedule:
+    # A cada 12 horas
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar lista M3U
+        run: |
+          python gerar_cinemax.py
+
+      - name: Commit e push se houver mudanças
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p playlists
+          git add playlists/cinemax.m3u
+          if git diff --staged --quiet; then
+            echo "Nenhuma mudança."
+          else
+            git commit -m "Atualização automática da lista CineMax $(date -u +%Y-%m-%d)"
+            git push
+          fi
